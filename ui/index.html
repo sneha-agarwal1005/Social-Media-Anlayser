@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Social Network Analyzer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>🌐 Social Network Analyzer</h1>
+<p id="msg"></p>
+
+<div class="container">
+
+    <!-- USERS -->
+    <div class="card">
+        <h2>👤 Users</h2>
+        <input id="userId" placeholder="User ID">
+        <input id="userName" placeholder="Name">
+        <button onclick="addUser()">Add User</button>
+
+        <input id="searchName" placeholder="Search name">
+        <button onclick="searchUser()">Search</button>
+        <pre id="searchOutput"></pre>
+    </div>
+
+    <!-- FRIENDS -->
+    <div class="card">
+        <h2>🤝 Friends</h2>
+        <input id="f1" placeholder="User 1">
+        <input id="f2" placeholder="User 2">
+        <button onclick="addFriend()">Add Friend</button>
+
+        <button onclick="showPopular()">Popular Users</button>
+        <pre id="popularOutput"></pre>
+    </div>
+
+    <!-- MUTUAL -->
+    <div class="card">
+        <h2>👥 Mutual Friends</h2>
+        <input id="m1" placeholder="User 1">
+        <input id="m2" placeholder="User 2">
+        <button onclick="mutualFriends()">Show</button>
+        <pre id="mutualOutput"></pre>
+    </div>
+
+    <!-- SUGGESTIONS -->
+    <div class="card">
+        <h2>💡 Suggestions</h2>
+        <input id="sid" placeholder="User ID">
+        <button onclick="suggest()">Get Suggestions</button>
+        <pre id="suggestOutput"></pre>
+    </div>
+
+    <!-- GRAPH -->
+    <div class="card">
+        <h2>📊 Graph Traversal</h2>
+        <input id="startId" placeholder="Start ID">
+        <button onclick="runBFS()">BFS</button>
+        <button onclick="runDFS()">DFS</button>
+        <pre id="graphOutput"></pre>
+    </div>
+
+    <!-- SHORTEST PATH -->
+    <div class="card">
+        <h2>📍 Shortest Path</h2>
+        <input id="src" placeholder="Source">
+        <input id="dest" placeholder="Destination">
+        <button onclick="shortestPath()">Find</button>
+        <pre id="pathOutput"></pre>
+    </div>
+
+    <!-- GROUPS -->
+    <div class="card">
+        <h2>🌍 Communities</h2>
+        <button onclick="groups()">Show Groups</button>
+        <pre id="groupOutput"></pre>
+    </div>
+
+    <!-- CYCLE -->
+    <div class="card">
+        <h2>🔁 Cycle Detection</h2>
+        <button onclick="checkCycle()">Check</button>
+        <pre id="cycleOutput"></pre>
+    </div>
+
+    <!-- SAVE -->
+    <div class="card">
+        <h2>💾 Save Data</h2>
+        <button onclick="saveData()">Download data.txt</button>
+    </div>
+
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
